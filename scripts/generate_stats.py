@@ -72,19 +72,19 @@ FEATURED_REPO_ORDER = [
 ]
 
 STACK = [
-    ("Languages", "#0071e3", [
+    ("Languages", "#ff2d20", [
         ("Python", "#3572A5"), ("TypeScript", "#3178c6"), ("JavaScript", "#f1e05a"),
         ("C++", "#f34b7d"), ("C#", "#178600"),
     ]),
-    ("Web & APIs", "#30b455", [
+    ("Web & APIs", "#d91e2b", [
         ("React", "#61dafb"), ("Next.js", "#8e8e93"), ("Node.js", "#339933"),
         ("FastAPI", "#009688"), ("Express.js", "#8e8e93"),
     ]),
-    ("AI, ML & 3D", "#ff9f0a", [
+    ("AI, ML & 3D", "#f5a623", [
         ("PyTorch", "#ee4c2c"), ("TensorFlow", "#ff6f00"), ("Unity", "#8e8e93"),
         ("NumPy", "#4dabcf"), ("Pandas", "#e70488"),
     ]),
-    ("Tools & Cloud", "#bf5af2", [
+    ("Tools & Cloud", "#b71c1c", [
         ("Git", "#f05032"), ("GitHub", "#8e8e93"), ("Vercel", "#8e8e93"),
         ("Netlify", "#00c7b7"), ("Figma", "#f24e1e"), ("Blender", "#f5792a"),
     ]),
@@ -125,14 +125,14 @@ FONT = (
 
 THEMES = {
     "light": dict(
-        bg="#ffffff", border="#d2d2d7", text="#1d1d1f", sub="#6e6e73",
-        tile="#f5f5f7", accent="#0071e3", green="#30b455", orange="#ff9f0a",
-        heat=["#ebebef", "#bdecc9", "#78d894", "#34b85a", "#1e8a3e"],
+        bg="#fffafa", border="#e8c8c8", text="#141111", sub="#6b5252",
+        tile="#f8efef", accent="#d91e2b", green="#c88a04", orange="#a80f18",
+        heat=["#f5ebeb", "#f5b8b8", "#e56b6b", "#c92a2a", "#8f1119"],
     ),
     "dark": dict(
-        bg="#000000", border="#2c2c2e", text="#f5f5f7", sub="#98989d",
-        tile="#1c1c1e", accent="#2997ff", green="#30d158", orange="#ff9f0a",
-        heat=["#1c1c1e", "#12452a", "#1b7a3d", "#30b455", "#66e088"],
+        bg="#050505", border="#3b1214", text="#f5f5f7", sub="#a89898",
+        tile="#140a0b", accent="#ff2d20", green="#f5a623", orange="#c41e25",
+        heat=["#1a0d0e", "#4d1115", "#8f1920", "#cc2424", "#ff3b30"],
     ),
 }
 
@@ -810,9 +810,9 @@ def card_about(d: dict, t: dict) -> str:
         '<g clip-path="url(#ac)">',
         f'<rect x="0" y="0" width="{W}" height="44" fill="{t["tile"]}"/>',
         f'<line x1="0" x2="{W}" y1="44" y2="44" stroke="{t["border"]}"/>',
-        f'<circle cx="26" cy="22" r="6" fill="#ff5f57" style="animation:twinkle 3.2s ease-in-out infinite"/>',
-        f'<circle cx="46" cy="22" r="6" fill="#febc2e" style="animation:twinkle 3.2s ease-in-out .4s infinite"/>',
-        f'<circle cx="66" cy="22" r="6" fill="#28c840" style="animation:twinkle 3.2s ease-in-out .8s infinite"/>',
+        f'<circle cx="26" cy="22" r="6" fill="#ff2d20" style="animation:twinkle 3.2s ease-in-out infinite"/>',
+        f'<circle cx="46" cy="22" r="6" fill="#f5a623" style="animation:twinkle 3.2s ease-in-out .4s infinite"/>',
+        f'<circle cx="66" cy="22" r="6" fill="#9e141c" style="animation:twinkle 3.2s ease-in-out .8s infinite"/>',
         f'<text x="{W//2}" y="26" font-size="12.5" font-weight="500" text-anchor="middle" class="sub" style="font-family:{mono}">developer.py  —  {escape(USERNAME)}</text>',
         f'<circle cx="{W-116}" cy="22" r="4" fill="{t["green"]}" style="transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-in-out infinite"/>',
         f'<text x="{W-104}" y="26" font-size="11.5" font-weight="500" class="sub">Python 3.12</text>',
@@ -844,7 +844,7 @@ def card_projects(d: dict, t: dict) -> str:
         ("HashForge", "Security · npm Package", "Zero-dependency pure-JS Argon2id hashing (RFC 9106)", ["JavaScript", "RFC 9106", "npm"], t["accent"]),
         ("DrillVR", "AI · VR Simulation", "AI-driven live VR training drills built in Unity", ["Unity", "C#", "AI", "Netlify"], t["green"]),
         ("Apex Intelligence", "Quant · AI Backend", "Trading intelligence API with RAG, sentiment & GPT", ["Python", "FastAPI", "RAG"], t["orange"]),
-        ("CBRN-Trainer", "Mobile VR · Sim", "Disaster response VR prototype for MHA PS-269", ["Unity", "C#", "VR"], "#bf5af2"),
+        ("CBRN-Trainer", "Mobile VR · Sim", "Disaster response VR prototype for MHA PS-269", ["Unity", "C#", "VR"], "#b71c1c"),
     ]
     bw, bh, gap = 380, 128, 16
     h = 92 + 2 * bh + gap + 24
@@ -884,7 +884,7 @@ def card_mission(d: dict, t: dict) -> str:
         ("VR & Interactive 3D", "Iterating on DrillVR & CBRN sims", "Building", t["orange"]),
         ("Full-Stack Craft", "Shipping polished web apps & APIs", "Active", t["accent"]),
         ("Open Source", "Contributing & publishing packages", "Growing", t["green"]),
-        ("Engineering Depth", "Mastering C++, systems & algorithms", "2027 Goal", "#bf5af2"),
+        ("Engineering Depth", "Mastering C++, systems & algorithms", "2027 Goal", "#d91e2b"),
     ]
     bw, bh, gap = 380, 74, 14
     h = 92 + 3 * bh + 2 * gap + 24
@@ -938,7 +938,7 @@ def card_highlights(d: dict, t: dict) -> str:
         ("VR Simulation", "Unity · DrillVR & CBRN-Trainer", t["orange"], "orbit"),
         ("AI & Quant ML", "FastAPI, RAG & computer vision", t["accent"], "pipe"),
         ("Full-Stack Web", "React, Next.js, Node & Vite", t["green"], "arc"),
-        ("23+ Public Repos", "Shipping real tools & demos", "#bf5af2", "eq"),
+        ("23+ Public Repos", "Shipping real tools & demos", "#d91e2b", "eq"),
     ]
     tw, th, gap = 248, 88, 16
     h = 92 + 2 * th + gap + 24
@@ -1003,7 +1003,7 @@ def card_learning(d: dict, t: dict) -> str:
         ("VR & 3D Systems", "Unity C#, simulation & spatial UX", 80, t["orange"]),
         ("Full-Stack Architecture", "TypeScript, Next.js, Node & APIs", 88, t["accent"]),
         ("Computer Vision", "OpenCV, EasyOCR & ViT (TrOCR)", 75, t["green"]),
-        ("Systems & Algorithms", "C++, Python & problem solving", 78, "#bf5af2"),
+        ("Systems & Algorithms", "C++, Python & problem solving", 78, "#d91e2b"),
     ]
     bw, bh, gap = 380, 68, 14
     h = 92 + 3 * bh + 2 * gap + 24

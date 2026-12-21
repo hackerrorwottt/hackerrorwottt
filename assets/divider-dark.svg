@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="20" viewBox="0 0 840 20" role="img">
 <style>
   text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f5f5f7; }
-  .sub { fill: #98989d; }
+  .sub { fill: #a89898; }
   .fade { animation: fade .7s cubic-bezier(.2,.8,.2,1) both; }
   .rise { animation: rise .8s cubic-bezier(.2,.8,.2,1) both; }
   @keyframes fade { from { opacity: 0; } }
@@ -28,16 +28,16 @@
 
 <defs>
   <linearGradient id="dg" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#2997ff" stop-opacity="0"/>
-    <stop offset=".5" stop-color="#2997ff" stop-opacity=".95"/>
-    <stop offset="1" stop-color="#30d158" stop-opacity="0"/>
+    <stop offset="0" stop-color="#ff2d20" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#ff2d20" stop-opacity=".95"/>
+    <stop offset="1" stop-color="#f5a623" stop-opacity="0"/>
   </linearGradient>
   <clipPath id="dc"><rect x="32" y="8" width="776" height="4" rx="2"/></clipPath>
 </defs>
-<rect x="32" y="9" width="776" height="2" rx="1" fill="#2c2c2e" opacity=".55"/>
+<rect x="32" y="9" width="776" height="2" rx="1" fill="#3b1214" opacity=".55"/>
 <g clip-path="url(#dc)">
   <rect x="0" y="8" width="140" height="4" rx="2" fill="url(#dg)" style="animation:glide 3.6s ease-in-out infinite"/>
 </g>
-<circle cx="420" cy="10" r="3.5" fill="#2997ff" style="transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite"/>
+<circle cx="420" cy="10" r="3.5" fill="#ff2d20" style="transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite"/>
 
 </svg>
