@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Shlok Sharma" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-banner-dark.svg">
+  <img src="assets/ironman-banner-light.svg" alt="Shlok Sharma" width="100%">
 </picture>
 
 <a href="https://github.com/hackerrorwottt?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0a0a0a?style=flat-square&logo=github&logoColor=ff2d20" alt="Repositories"></a>
@@ -16,8 +16,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <img src="assets/divider-light.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-divider-dark.svg">
+  <img src="assets/ironman-divider-light.svg" alt="" width="100%">
 </picture>
 
 </div>
@@ -27,8 +27,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
-  <img src="assets/about-light.svg" alt="Developer dataclass in Python" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-about-dark.svg">
+  <img src="assets/ironman-about-light.svg" alt="Developer dataclass in Python" width="100%">
 </picture>
 
 </div>
@@ -65,8 +65,8 @@ B.Tech CSE student at Newton School of Technology building software across secur
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg">
-  <img src="assets/highlights-light.svg" alt="Beyond the code: highlights and domains" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-highlights-dark.svg">
+  <img src="assets/ironman-highlights-light.svg" alt="Beyond the code: highlights and domains" width="100%">
 </picture>
 
 </div>
@@ -88,8 +88,8 @@ B.Tech CSE student at Newton School of Technology building software across secur
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <img src="assets/divider-light.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-divider-dark.svg">
+  <img src="assets/ironman-divider-light.svg" alt="" width="100%">
 </picture>
 
 </div>
@@ -99,8 +99,8 @@ B.Tech CSE student at Newton School of Technology building software across secur
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" alt="Tech Stack: Python, TypeScript, JavaScript, C++, C#, React, Next.js, Node.js, FastAPI, Express.js, PyTorch, TensorFlow, Unity, NumPy, Pandas, Git, GitHub, Vercel, Netlify, Figma, Blender" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-stack-dark.svg">
+  <img src="assets/ironman-stack-light.svg" alt="Tech Stack: Python, TypeScript, JavaScript, C++, C#, React, Next.js, Node.js, FastAPI, Express.js, PyTorch, TensorFlow, Unity, NumPy, Pandas, Git, GitHub, Vercel, Netlify, Figma, Blender" width="100%">
 </picture>
 
 <br>
@@ -113,8 +113,8 @@ B.Tech CSE student at Newton School of Technology building software across secur
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/learning-dark.svg">
-  <img src="assets/learning-light.svg" alt="What I am learning right now" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-learning-dark.svg">
+  <img src="assets/ironman-learning-light.svg" alt="What I am learning right now" width="100%">
 </picture>
 
 </div>
@@ -138,8 +138,8 @@ B.Tech CSE student at Newton School of Technology building software across secur
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <img src="assets/divider-light.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-divider-dark.svg">
+  <img src="assets/ironman-divider-light.svg" alt="" width="100%">
 </picture>
 
 </div>
@@ -149,33 +149,33 @@ B.Tech CSE student at Newton School of Technology building software across secur
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
-  <img src="assets/overview-light.svg" alt="GitHub overview" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-overview-dark.svg">
+  <img src="assets/ironman-overview-light.svg" alt="GitHub overview" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg">
-  <img src="assets/heatmap-light.svg" alt="Contribution heatmap" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-heatmap-dark.svg">
+  <img src="assets/ironman-heatmap-light.svg" alt="Contribution heatmap" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/monthly-dark.svg">
-  <img src="assets/monthly-light.svg" alt="Monthly commits, pull requests and issues" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-monthly-dark.svg">
+  <img src="assets/ironman-monthly-light.svg" alt="Monthly commits, pull requests and issues" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img src="assets/languages-light.svg" alt="Language breakdown" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-languages-dark.svg">
+  <img src="assets/ironman-languages-light.svg" alt="Language breakdown" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/repos-dark.svg">
-  <img src="assets/repos-light.svg" alt="Top repositories" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-repos-dark.svg">
+  <img src="assets/ironman-repos-light.svg" alt="Top repositories" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hackerrorwottt/hackerrorwottt/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/hackerrorwottt/hackerrorwottt/output/snake-light.svg" alt="Contribution snake" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hackerrorwottt/hackerrorwottt/output/snake-dark.svg?v=ironman">
+  <img src="https://raw.githubusercontent.com/hackerrorwottt/hackerrorwottt/output/snake-dark.svg?v=ironman" alt="Contribution snake" width="100%">
 </picture>
 
 </div>
@@ -185,8 +185,8 @@ B.Tech CSE student at Newton School of Technology building software across secur
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <img src="assets/divider-light.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-divider-dark.svg">
+  <img src="assets/ironman-divider-light.svg" alt="" width="100%">
 </picture>
 
 </div>
@@ -196,8 +196,8 @@ B.Tech CSE student at Newton School of Technology building software across secur
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
-  <img src="assets/projects-light.svg" alt="Featured projects: HashForge, DrillVR, Apex Intelligence, CBRN-Trainer" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-projects-dark.svg">
+  <img src="assets/ironman-projects-light.svg" alt="Featured projects: HashForge, DrillVR, Apex Intelligence, CBRN-Trainer" width="100%">
 </picture>
 
 </div>
@@ -212,8 +212,8 @@ B.Tech CSE student at Newton School of Technology building software across secur
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <img src="assets/divider-light.svg" alt="" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-divider-dark.svg">
+  <img src="assets/ironman-divider-light.svg" alt="" width="100%">
 </picture>
 
 </div>
@@ -223,8 +223,8 @@ B.Tech CSE student at Newton School of Technology building software across secur
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/mission-dark.svg">
-  <img src="assets/mission-light.svg" alt="Current mission roadmap" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-mission-dark.svg">
+  <img src="assets/ironman-mission-light.svg" alt="Current mission roadmap" width="100%">
 </picture>
 
 </div>
@@ -248,8 +248,8 @@ B.Tech CSE student at Newton School of Technology building software across secur
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img src="assets/footer-light.svg" alt="The best way to learn is to build something, break it, and understand why." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ironman-footer-dark.svg">
+  <img src="assets/ironman-footer-light.svg" alt="The best way to learn is to build something, break it, and understand why." width="100%">
 </picture>
 
 <sub><i>The best way to learn is to build something, break it, and understand why.</i></sub>

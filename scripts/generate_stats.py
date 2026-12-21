@@ -123,17 +123,15 @@ FONT = (
     "'Helvetica Neue', Helvetica, Arial, sans-serif"
 )
 
+IRONMAN_THEME = dict(
+    bg="#060203", border="#7a151a", text="#f8f4f4", sub="#b89696",
+    tile="#140708", accent="#ff1e1e", green="#f5b800", orange="#d90429",
+    heat=["#1c090a", "#520d11", "#991119", "#d91420", "#ff2a1f"],
+)
+
 THEMES = {
-    "light": dict(
-        bg="#fffafa", border="#e8c8c8", text="#141111", sub="#6b5252",
-        tile="#f8efef", accent="#d91e2b", green="#c88a04", orange="#a80f18",
-        heat=["#f5ebeb", "#f5b8b8", "#e56b6b", "#c92a2a", "#8f1119"],
-    ),
-    "dark": dict(
-        bg="#050505", border="#3b1214", text="#f5f5f7", sub="#a89898",
-        tile="#140a0b", accent="#ff2d20", green="#f5a623", orange="#c41e25",
-        heat=["#1a0d0e", "#4d1115", "#8f1920", "#cc2424", "#ff3b30"],
-    ),
+    "light": IRONMAN_THEME,
+    "dark": IRONMAN_THEME,
 }
 
 # --------------------------------------------------------------------------- #
@@ -398,8 +396,15 @@ def base_css(t: dict) -> str:
 
 def wrap(w: int, h: int, css: str, body: str, t: dict, card: bool = True) -> str:
     frame = (
-        f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="22" '
-        f'fill="{t["bg"]}" stroke="{t["border"]}"/>' if card else ""
+        f'<defs><linearGradient id="imTop" x1="0" y1="0" x2="1" y2="0">'
+        f'<stop offset="0" stop-color="{t["accent"]}" stop-opacity=".1"/>'
+        f'<stop offset=".5" stop-color="{t["accent"]}" stop-opacity=".9"/>'
+        f'<stop offset="1" stop-color="{t["green"]}" stop-opacity=".15"/>'
+        f'</linearGradient></defs>'
+        f'<rect x=".75" y=".75" width="{w-1.5}" height="{h-1.5}" rx="22" '
+        f'fill="{t["bg"]}" stroke="{t["border"]}" stroke-width="1.5"/>'
+        f'<rect x="28" y="0.75" width="{w-56}" height="2.2" rx="1.1" fill="url(#imTop)"/>'
+        if card else ""
     )
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
@@ -541,7 +546,7 @@ def card_banner(d: dict, t: dict) -> str:
 <g clip-path="url(#ul)"><rect x="{x0}" y="152" width="48" height="3" fill="#ffffff" opacity=".6" style="animation:sweep 4.5s ease-in-out 1.2s infinite"/></g>
 {''.join(tags)}
 """
-    return wrap(W, h, css, body, t, card=False)
+    return wrap(W, h, css, body, t, card=True)
 
 
 def card_overview(d: dict, t: dict) -> str:
@@ -1105,9 +1110,12 @@ def main() -> int:
         data = fetch_live(token)
 
     args.out.mkdir(parents=True, exist_ok=True)
+    for old_svg in args.out.glob("*.svg"):
+        if not old_svg.name.startswith("ironman-"):
+            old_svg.unlink()
     for theme_name, theme in THEMES.items():
         for card_name, fn in CARDS.items():
-            path = args.out / f"{card_name}-{theme_name}.svg"
+            path = args.out / f"ironman-{card_name}-{theme_name}.svg"
             path.write_text(fn(data, theme), encoding="utf-8")
     print(f"Wrote {len(CARDS) * len(THEMES)} SVGs to {args.out}")
     return 0
