@@ -1,21 +1,257 @@
+<div align="center">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shlxk.sharma) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/shlxk.sharma) 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Shlok Sharma" width="100%">
+</picture>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=hackerrorwottt&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=hackerrorwottt&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=hackerrorwottt&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<a href="https://github.com/hackerrorwottt?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1d1d1f?style=flat-square&logo=github&logoColor=white" alt="Repositories"></a>
+<a href="https://www.npmjs.com/package/hashforge"><img src="https://img.shields.io/badge/npm-hashforge-0071e3?style=flat-square&logo=npm&logoColor=white" alt="npm hashforge"></a>
+<a href="https://instagram.com/shlxk.sharma"><img src="https://img.shields.io/badge/Instagram-1d1d1f?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="https://pinterest.com/shlxk.sharma"><img src="https://img.shields.io/badge/Pinterest-1d1d1f?style=flat-square&logo=pinterest&logoColor=white" alt="Pinterest"></a>
+<img src="https://komarev.com/ghpvc/?username=hackerrorwottt&style=flat-square&color=30b455&label=Views" alt="Profile views">
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+</div>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=hackerrorwottt&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<div align="center">
 
----
-[![](https://visitcount.itsvg.in/api?id=hackerrorwottt&icon=0&color=0)](https://visitcount.itsvg.in)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" alt="" width="100%">
+</picture>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
+
+## About
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+  <img src="assets/about-light.svg" alt="Developer dataclass in Python" width="100%">
+</picture>
+
+</div>
+
+<details>
+<summary><b>View Python source</b></summary>
+
+```python
+from dataclasses import dataclass, field
+
+
+@dataclass
+class Developer:
+    name: str = "Shlok Sharma"
+    role: str = "B.Tech CSE student"
+    languages: list = field(default_factory=lambda: ["Python", "TypeScript", "C#"])
+    focus: list = field(default_factory=lambda: [
+        "Security & Cryptography",
+        "AI/ML & RAG Backends",
+        "VR & 3D Simulations",
+    ])
+
+    def mindset(self) -> str:
+        return "Build. Break. Learn. Repeat."
+
+
+print(Developer().mindset())
+```
+
+</details>
+
+B.Tech CSE student at Newton School of Technology building software across security, AI/ML, VR simulations, and full-stack web. Focused on shipping real projects—from a zero-dependency RFC 9106 Argon2id package on npm to Unity VR training simulations and RAG-powered backends.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg">
+  <img src="assets/highlights-light.svg" alt="Beyond the code: highlights and domains" width="100%">
+</picture>
+
+</div>
+
+<details>
+<summary><b>More about me</b></summary>
+
+<br>
+
+- 🎓 B.Tech CSE at Newton School of Technology
+- 🔐 Built and published [**hashforge**](https://www.npmjs.com/package/hashforge) — zero-dependency Argon2id (RFC 9106) in pure JavaScript
+- 🥽 Developing interactive VR training simulations in Unity & C# (`DrillVR`, `CBRN-Trainer`)
+- 🤖 Building AI/ML & quant intelligence backends with FastAPI, RAG, and computer vision
+- 💻 Full-stack web development with React, Next.js, TypeScript, Node.js, and Express
+- 🎯 Goal: build reliable, high-impact software across systems, security, and AI
+
+</details>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" alt="" width="100%">
+</picture>
+
+</div>
+
+## Stack
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Tech Stack: Python, TypeScript, JavaScript, C++, C#, React, Next.js, Node.js, FastAPI, Express.js, PyTorch, TensorFlow, Unity, NumPy, Pandas, Git, GitHub, Vercel, Netlify, Figma, Blender" width="100%">
+</picture>
+
+<br>
+
+<img src="https://img.shields.io/badge/scikit--learn-ML-1d1d1f?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+<img src="https://img.shields.io/badge/AWS-Cloud-1d1d1f?style=flat-square" alt="AWS">
+<img src="https://img.shields.io/badge/Render-Hosting-1d1d1f?style=flat-square&logo=render&logoColor=white" alt="Render">
+<img src="https://img.shields.io/badge/Django-Backend-1d1d1f?style=flat-square&logo=django&logoColor=white" alt="Django">
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/learning-dark.svg">
+  <img src="assets/learning-light.svg" alt="What I am learning right now" width="100%">
+</picture>
+
+</div>
+
+<details>
+<summary><b>What I'm learning right now</b></summary>
+
+<br>
+
+| Area | Focus |
+|---|---|
+| Applied Cryptography | RFC specifications, password hashing, and secure auth flows |
+| AI & LLM Engineering | RAG pipelines, FastAPI backends, sentiment & evaluation |
+| VR & 3D Systems | Unity (URP), C# simulation mechanics, and spatial interaction |
+| Full-Stack Architecture | TypeScript, Next.js, React, Node.js, and REST APIs |
+| Computer Vision | OpenCV preprocessing, EasyOCR, and Vision Transformers (TrOCR) |
+| Systems & Algorithms | C++, Python, and core problem-solving fundamentals |
+
+</details>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" alt="" width="100%">
+</picture>
+
+</div>
+
+## Analytics
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
+  <img src="assets/overview-light.svg" alt="GitHub overview" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg">
+  <img src="assets/heatmap-light.svg" alt="Contribution heatmap" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/monthly-dark.svg">
+  <img src="assets/monthly-light.svg" alt="Monthly commits, pull requests and issues" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img src="assets/languages-light.svg" alt="Language breakdown" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/repos-dark.svg">
+  <img src="assets/repos-light.svg" alt="Top repositories" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hackerrorwottt/hackerrorwottt/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/hackerrorwottt/hackerrorwottt/output/snake-light.svg" alt="Contribution snake" width="100%">
+</picture>
+
+</div>
+
+<sub>Cards are generated by [`scripts/generate_stats.py`](scripts/generate_stats.py) and refreshed every 6 hours by GitHub Actions.</sub>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" alt="" width="100%">
+</picture>
+
+</div>
+
+## Featured projects
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
+  <img src="assets/projects-light.svg" alt="Featured projects: HashForge, DrillVR, Apex Intelligence, CBRN-Trainer" width="100%">
+</picture>
+
+</div>
+
+| Project | Stack | What it is |
+|---|---|---|
+| [**HashForge**](https://github.com/hackerrorwottt/HashForge) | JavaScript · RFC 9106 · [npm](https://www.npmjs.com/package/hashforge) | Independent, zero-dependency pure-JS implementation of Argon2id password hashing ([Live Demo](https://hashforge-security-suite.netlify.app/)) |
+| [**DrillVR**](https://github.com/hackerrorwottt/DrillVR) | Unity · C# · AI · Netlify | AI-driven VR live training drills simulation ([Live Demo](https://drillvr-simulation.netlify.app)) |
+| [**Apex Intelligence**](https://github.com/hackerrorwottt/Apex-Intelligence-) | Python · FastAPI · RAG · GPT | Quant trading intelligence backend featuring an 8-step pipeline, RAG, sentiment analysis, and explanation layer |
+| [**CBRN-Trainer**](https://github.com/hackerrorwottt/CBRN) | Unity · C# · Mobile VR | Educational mobile VR disaster response simulation prototype built for MHA Problem Statement 269 |
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" alt="" width="100%">
+</picture>
+
+</div>
+
+## Current mission
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mission-dark.svg">
+  <img src="assets/mission-light.svg" alt="Current mission roadmap" width="100%">
+</picture>
+
+</div>
+
+<details>
+<summary><b>Mission checklist</b></summary>
+
+<br>
+
+- [ ] Expand HashForge and build more zero-dependency security tools
+- [ ] Ship production-ready AI, RAG, and quant ML backends
+- [ ] Iterate on DrillVR and CBRN-Trainer VR simulation experiences
+- [ ] Keep shipping polished full-stack web apps with TypeScript & Next.js
+- [ ] Contribute to open source and publish reusable packages
+- [ ] Deepen skills in C++, systems programming, and algorithms
+
+</details>
+
+<br>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" alt="The best way to learn is to build something, break it, and understand why." width="100%">
+</picture>
+
+<sub><i>The best way to learn is to build something, break it, and understand why.</i></sub>
+
+</div>

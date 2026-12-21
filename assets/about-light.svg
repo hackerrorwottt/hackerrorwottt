@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="342" viewBox="0 0 840 342" role="img">
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #1d1d1f; }
+  .sub { fill: #6e6e73; }
+  .fade { animation: fade .7s cubic-bezier(.2,.8,.2,1) both; }
+  .rise { animation: rise .8s cubic-bezier(.2,.8,.2,1) both; }
+  @keyframes fade { from { opacity: 0; } }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+  @keyframes loopgrow { 0% { transform: scaleY(0); } 14% { transform: scaleY(1); } 100% { transform: scaleY(1); } }
+  @keyframes loopgrowx { 0% { transform: scaleX(0); } 14% { transform: scaleX(1); } 100% { transform: scaleX(1); } }
+  @keyframes loopdraw { 0% { stroke-dashoffset: 1; } 28% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 0; } }
+  @keyframes looppop { 0%, 6% { opacity: 0; transform: translateY(8px); } 18%, 100% { opacity: 1; transform: none; } }
+  @keyframes loopfade { 0%, 8% { opacity: 0; } 20%, 100% { opacity: 1; } }
+  @keyframes wave { 0%, 50%, 100% { transform: scale(1); opacity: 1; } 64% { transform: scale(.45); opacity: .55; } 78% { transform: scale(1.08); opacity: 1; } }
+  @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.9); opacity: .45; } }
+  @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+  @keyframes sweep { 0% { transform: translateX(-90px) skewX(-18deg); } 35%, 100% { transform: translateX(460px) skewX(-18deg); } }
+  @keyframes sweepwide { 0% { transform: translateX(-160px) skewX(-18deg); } 45%, 100% { transform: translateX(960px) skewX(-18deg); } }
+  @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes spinrev { to { transform: rotate(-360deg); } }
+  @keyframes slidewave { 0% { transform: translateX(0); } 100% { transform: translateX(-420px); } }
+  @keyframes barsway { 0%, 100% { transform: scaleY(.35); } 50% { transform: scaleY(1); } }
+  @keyframes glide { 0% { transform: translateX(-140px); opacity: 0; } 15%, 85% { opacity: 1; } 100% { transform: translateX(920px); opacity: 0; } }
+  @keyframes scanline { 0% { transform: translateY(-24px); opacity: 0; } 20%, 80% { opacity: .16; } 100% { transform: translateY(360px); opacity: 0; } }
+</style>
+<rect x=".5" y=".5" width="839" height="341" rx="22" fill="#ffffff" stroke="#d2d2d7"/>
+<defs><clipPath id="ac"><rect x=".5" y=".5" width="839" height="341" rx="22"/></clipPath></defs>
+<g clip-path="url(#ac)">
+<rect x="0" y="0" width="840" height="44" fill="#f5f5f7"/>
+<line x1="0" x2="840" y1="44" y2="44" stroke="#d2d2d7"/>
+<circle cx="26" cy="22" r="6" fill="#ff5f57" style="animation:twinkle 3.2s ease-in-out infinite"/>
+<circle cx="46" cy="22" r="6" fill="#febc2e" style="animation:twinkle 3.2s ease-in-out .4s infinite"/>
+<circle cx="66" cy="22" r="6" fill="#28c840" style="animation:twinkle 3.2s ease-in-out .8s infinite"/>
+<text x="420" y="26" font-size="12.5" font-weight="500" text-anchor="middle" class="sub" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace">developer.py  —  hackerrorwottt</text>
+<circle cx="724" cy="22" r="4" fill="#30b455" style="transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-in-out infinite"/>
+<text x="736" y="26" font-size="11.5" font-weight="500" class="sub">Python 3.12</text>
+<rect x="0" y="44" width="840" height="24" fill="#0071e3" style="animation:scanline 7s linear infinite"/>
+</g>
+<g style="animation:looppop 10s ease 0.15s infinite both"><text x="26" y="78" font-size="11.5" class="sub" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;opacity:.55">01</text><text x="56" y="78" font-size="13" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace"><tspan fill="#0071e3">from </tspan><tspan fill="#1d1d1f">dataclasses </tspan><tspan fill="#0071e3">import </tspan><tspan fill="#1d1d1f">dataclass, field</tspan></text></g>
+<g style="animation:looppop 10s ease 0.27s infinite both"><text x="26" y="104" font-size="11.5" class="sub" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;opacity:.55">02</text><text x="56" y="104" font-size="13" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace"><tspan fill="#ff9f0a">@dataclass</tspan></text></g>
+<g style="animation:looppop 10s ease 0.39s infinite both"><text x="26" y="130" font-size="11.5" class="sub" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;opacity:.55">03</text><text x="56" y="130" font-size="13" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace"><tspan fill="#0071e3">class </tspan><tspan fill="#ff9f0a">Developer</tspan><tspan fill="#1d1d1f">:</tspan></text></g>
+<g style="animation:looppop 10s ease 0.51s infinite both"><text x="26" y="156" font-size="11.5" class="sub" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;opacity:.55">04</text><text x="56" y="156" font-size="13" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace"><tspan fill="#1d1d1f">    name: </tspan><tspan fill="#ff9f0a">str </tspan><tspan fill="#1d1d1f">= </tspan><tspan fill="#30b455">&quot;Shlok Sharma&quot;</tspan></text></g>
+<g style="animation:looppop 10s ease 0.63s infinite both"><text x="26" y="182" font-size="11.5" class="sub" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;opacity:.55">05</text><text x="56" y="182" font-size="13" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace"><tspan fill="#1d1d1f">    role: </tspan><tspan fill="#ff9f0a">str </tspan><tspan fill="#1d1d1f">= </tspan><tspan fill="#30b455">&quot;B.Tech CSE student&quot;</tspan></text></g>
+<g style="animation:looppop 10s ease 0.75s infinite both"><text x="26" y="208" font-size="11.5" class="sub" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;opacity:.55">06</text><text x="56" y="208" font-size="13" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace"><tspan fill="#1d1d1f">    languages: </tspan><tspan fill="#ff9f0a">list </tspan><tspan fill="#1d1d1f">= [</tspan><tspan fill="#30b455">&quot;Python&quot;</tspan><tspan fill="#1d1d1f">, </tspan><tspan fill="#30b455">&quot;TypeScript&quot;</tspan><tspan fill="#1d1d1f">, </tspan><tspan fill="#30b455">&quot;C#&quot;</tspan><tspan fill="#1d1d1f">]</tspan></text></g>
+<g style="animation:looppop 10s ease 0.87s infinite both"><text x="26" y="234" font-size="11.5" class="sub" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;opacity:.55">07</text><text x="56" y="234" font-size="13" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace"><tspan fill="#1d1d1f">    focus: </tspan><tspan fill="#ff9f0a">list </tspan><tspan fill="#1d1d1f">= [</tspan><tspan fill="#30b455">&quot;Security&quot;</tspan><tspan fill="#1d1d1f">, </tspan><tspan fill="#30b455">&quot;AI/ML&quot;</tspan><tspan fill="#1d1d1f">, </tspan><tspan fill="#30b455">&quot;VR&quot;</tspan><tspan fill="#1d1d1f">]</tspan></text></g>
+<g style="animation:looppop 10s ease 0.99s infinite both"><text x="26" y="260" font-size="11.5" class="sub" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;opacity:.55">08</text><text x="56" y="260" font-size="13" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace"><tspan fill="#0071e3">    def </tspan><tspan fill="#ff9f0a">mindset</tspan><tspan fill="#1d1d1f">(self) -&gt; </tspan><tspan fill="#ff9f0a">str</tspan><tspan fill="#1d1d1f">: </tspan><tspan fill="#0071e3">return </tspan><tspan fill="#30b455">&quot;Build. Break. Learn. Repeat.&quot;</tspan></text></g>
+<g style="animation:looppop 10s ease 1.15s infinite both"><rect x="24" y="280" width="792" height="42" rx="12" fill="#f5f5f7" stroke="#d2d2d7"/><text x="42" y="305" font-size="12.5" style="font-family:'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace"><tspan fill="#0071e3">❯ </tspan><tspan class="sub">python developer.py  →  </tspan><tspan fill="#30b455" font-weight="600">"Build. Break. Learn. Repeat."</tspan></text><rect x="520" y="294" width="7" height="14" rx="1.5" fill="#0071e3" style="animation:twinkle .95s steps(2) infinite"/></g>
+</svg>
