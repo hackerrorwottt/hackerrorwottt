@@ -31,9 +31,9 @@
 <g clip-path="url(#lb)">
 <rect x="32.0" y="92" width="225.9" height="12" fill="#7355dd" style="transform-box:fill-box;transform-origin:0 50%;animation:loopgrowx 9s cubic-bezier(.2,.8,.2,1) 0.15s infinite both"/>
 <rect x="259.9" y="92" width="210.7" height="12" fill="#f1e05a" style="transform-box:fill-box;transform-origin:0 50%;animation:loopgrowx 9s cubic-bezier(.2,.8,.2,1) 0.25s infinite both"/>
-<rect x="472.6" y="92" width="77.5" height="12" fill="#e34c26" style="transform-box:fill-box;transform-origin:0 50%;animation:loopgrowx 9s cubic-bezier(.2,.8,.2,1) 0.35s infinite both"/>
-<rect x="552.1" y="92" width="71.2" height="12" fill="#3178c6" style="transform-box:fill-box;transform-origin:0 50%;animation:loopgrowx 9s cubic-bezier(.2,.8,.2,1) 0.45s infinite both"/>
-<rect x="625.3" y="92" width="57.1" height="12" fill="#3572A5" style="transform-box:fill-box;transform-origin:0 50%;animation:loopgrowx 9s cubic-bezier(.2,.8,.2,1) 0.55s infinite both"/>
+<rect x="472.5" y="92" width="77.5" height="12" fill="#e34c26" style="transform-box:fill-box;transform-origin:0 50%;animation:loopgrowx 9s cubic-bezier(.2,.8,.2,1) 0.35s infinite both"/>
+<rect x="552.0" y="92" width="71.2" height="12" fill="#3178c6" style="transform-box:fill-box;transform-origin:0 50%;animation:loopgrowx 9s cubic-bezier(.2,.8,.2,1) 0.45s infinite both"/>
+<rect x="625.2" y="92" width="57.3" height="12" fill="#3572A5" style="transform-box:fill-box;transform-origin:0 50%;animation:loopgrowx 9s cubic-bezier(.2,.8,.2,1) 0.55s infinite both"/>
 <rect x="684.4" y="92" width="56.4" height="12" fill="#663399" style="transform-box:fill-box;transform-origin:0 50%;animation:loopgrowx 9s cubic-bezier(.2,.8,.2,1) 0.65s infinite both"/>
 <rect x="742.8" y="92" width="63.2" height="12" fill="#8e8e93" style="transform-box:fill-box;transform-origin:0 50%;animation:loopgrowx 9s cubic-bezier(.2,.8,.2,1) 0.75s infinite both"/>
 <rect x="32" y="92" width="90" height="12" fill="#ffffff" opacity=".28" style="animation:sweepwide 5.5s ease-in-out 1.4s infinite"/>
